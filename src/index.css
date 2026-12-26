@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Open Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-terracotta: #C8653A;
+  --color-teal: #2A9D8F;
+  --color-cream: #FDF8F0;
+  --color-dark: #2B2B2B;
+  --color-ink: #1a1a1a;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Open Sans', ui-sans-serif, system-ui, sans-serif; background-color: #FDF8F0; color: #2B2B2B; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+::selection { background: rgba(200, 101, 58, 0.18); }
+
+.text-balance { text-wrap: balance; }
